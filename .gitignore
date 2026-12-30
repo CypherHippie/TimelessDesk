@@ -1,0 +1,32 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# databases and runtime state
+*.sqlite
+*.sqlite-*
+*.db
+*.pid
+*.flag
+supervisor.stop
+intel_snapshot.json
+poly_intel_snapshot.json
+btc_hourly_cache.json
+journal/
+registry/
+logs/
+*.log
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# archives / local artifacts
+*.zip
+*.tgz
+*.tar.gz
+screenshots/

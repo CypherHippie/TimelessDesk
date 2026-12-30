@@ -1,0 +1,176 @@
+{
+  "note": "US scheduled macro events (UTC ISO timestamps). Entries pause +/- 15 minutes around each release.",
+  "window_minutes": 15,
+  "events": [
+    {
+      "name": "US CPI (Nov 2026)",
+      "category": "CPI",
+      "utc": "2026-12-10T13:30:00Z"
+    },
+    {
+      "name": "FOMC Rate Decision (Dec 2026)",
+      "category": "FOMC",
+      "utc": "2026-12-16T19:00:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Dec 2026)",
+      "category": "NFP",
+      "utc": "2027-01-08T13:30:00Z"
+    },
+    {
+      "name": "US CPI (Dec 2026)",
+      "category": "CPI",
+      "utc": "2027-01-13T13:30:00Z"
+    },
+    {
+      "name": "FOMC Rate Decision (Jan 2027)",
+      "category": "FOMC",
+      "utc": "2027-01-27T19:00:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Jan 2027)",
+      "category": "NFP",
+      "utc": "2027-02-05T13:30:00Z"
+    },
+    {
+      "name": "US CPI (Jan 2027)",
+      "category": "CPI",
+      "utc": "2027-02-10T13:30:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Feb 2027)",
+      "category": "NFP",
+      "utc": "2027-03-05T13:30:00Z"
+    },
+    {
+      "name": "US CPI (Feb 2027)",
+      "category": "CPI",
+      "utc": "2027-03-10T13:30:00Z"
+    },
+    {
+      "name": "FOMC Rate Decision (Mar 2027)",
+      "category": "FOMC",
+      "utc": "2027-03-17T18:00:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Mar 2027)",
+      "category": "NFP",
+      "utc": "2027-04-02T12:30:00Z"
+    },
+    {
+      "name": "US CPI (Mar 2027)",
+      "category": "CPI",
+      "utc": "2027-04-13T12:30:00Z"
+    },
+    {
+      "name": "FOMC Rate Decision (Apr 2027)",
+      "category": "FOMC",
+      "utc": "2027-04-28T18:00:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Apr 2027)",
+      "category": "NFP",
+      "utc": "2027-05-07T12:30:00Z"
+    },
+    {
+      "name": "US CPI (Apr 2027)",
+      "category": "CPI",
+      "utc": "2027-05-12T12:30:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (May 2027)",
+      "category": "NFP",
+      "utc": "2027-06-04T12:30:00Z"
+    },
+    {
+      "name": "US CPI (May 2027)",
+      "category": "CPI",
+      "utc": "2027-06-10T12:30:00Z"
+    },
+    {
+      "name": "FOMC Rate Decision (Jun 2027)",
+      "category": "FOMC",
+      "utc": "2027-06-16T18:00:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Jun 2027)",
+      "category": "NFP",
+      "utc": "2027-07-02T12:30:00Z"
+    },
+    {
+      "name": "US CPI (Jun 2027)",
+      "category": "CPI",
+      "utc": "2027-07-14T12:30:00Z"
+    },
+    {
+      "name": "FOMC Rate Decision (Jul 2027)",
+      "category": "FOMC",
+      "utc": "2027-07-28T18:00:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Jul 2027)",
+      "category": "NFP",
+      "utc": "2027-08-06T12:30:00Z"
+    },
+    {
+      "name": "US CPI (Jul 2027)",
+      "category": "CPI",
+      "utc": "2027-08-11T12:30:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Aug 2027)",
+      "category": "NFP",
+      "utc": "2027-09-03T12:30:00Z"
+    },
+    {
+      "name": "US CPI (Aug 2027)",
+      "category": "CPI",
+      "utc": "2027-09-14T12:30:00Z"
+    },
+    {
+      "name": "FOMC Rate Decision (Sep 2027)",
+      "category": "FOMC",
+      "utc": "2027-09-22T18:00:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Sep 2027)",
+      "category": "NFP",
+      "utc": "2027-10-01T12:30:00Z"
+    },
+    {
+      "name": "US CPI (Sep 2027)",
+      "category": "CPI",
+      "utc": "2027-10-13T12:30:00Z"
+    },
+    {
+      "name": "FOMC Rate Decision (Nov 2027)",
+      "category": "FOMC",
+      "utc": "2027-11-03T18:00:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Oct 2027)",
+      "category": "NFP",
+      "utc": "2027-11-05T13:30:00Z"
+    },
+    {
+      "name": "US CPI (Oct 2027)",
+      "category": "CPI",
+      "utc": "2027-11-10T13:30:00Z"
+    },
+    {
+      "name": "US NFP Jobs Report (Nov 2027)",
+      "category": "NFP",
+      "utc": "2027-12-03T13:30:00Z"
+    },
+    {
+      "name": "US CPI (Nov 2027)",
+      "category": "CPI",
+      "utc": "2027-12-10T13:30:00Z"
+    },
+    {
+      "name": "FOMC Rate Decision (Dec 2027)",
+      "category": "FOMC",
+      "utc": "2027-12-15T19:00:00Z"
+    }
+  ]
+}

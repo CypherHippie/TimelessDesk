@@ -1,0 +1,23 @@
+[Unit]
+Description=Timeless Desk (supervisor -> desk.py + dashboard.py)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+# Replace the placeholders with your user and install path.
+User=YOUR_USER
+Group=YOUR_USER
+WorkingDirectory=/opt/timeless-desk
+ExecStart=/opt/timeless-desk/venv/bin/python /opt/timeless-desk/supervisor.py
+Restart=always
+RestartSec=10
+KillMode=mixed
+TimeoutStopSec=40
+UMask=0077
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=TZ=UTC
+
+[Install]
+WantedBy=multi-user.target
