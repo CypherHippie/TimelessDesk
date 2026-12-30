@@ -55,17 +55,35 @@ Supporting modules:
 
 ### Dashboard
 A read-only-by-default web UI served on `http://127.0.0.1:8787` (change the port with
-`TIMELESS_DASHBOARD_PORT`). It shows positions, agents, intel, quant analytics and reports, and has
-controls for pause, kill switch, settle and mode switching. It only listens on localhost. To view it on
+`TIMELESS_DASHBOARD_PORT`). 
+
+<img width="1895" height="823" alt="image" src="https://github.com/user-attachments/assets/ea82b6e1-012a-4d09-b86e-3dc6be10fd5e" />
+
+
+It shows positions, agents, intel, quant analytics and reports, and has
+controls for pause, kill switch, settle and mode switching. It only listens on localhost.
+
+<img width="1915" height="923" alt="image" src="https://github.com/user-attachments/assets/e084a41c-93d3-4cb8-ad56-6e8f6872ae88" />
+
+
+To view it on
 a remote server, use an SSH tunnel: `ssh -L 8787:127.0.0.1:8787 user@your-server`.
 
 ### Telegram Chief
 Optional. Create your own bot with [@BotFather](https://t.me/BotFather), put its token in
 `TELEGRAM_BOT_TOKEN` and your chat id in `TELEGRAM_CHAT_ID`. If they are empty, Telegram is simply disabled.
 
+<img width="982" height="891" alt="image" src="https://github.com/user-attachments/assets/92b7ec2d-67d0-4f9e-9f7d-b6b9219ac3f0" />
+
+
 ### Local reports
 Chief writes hourly LIVE and PAPER reports, a morning research brief and daily post-mortems into the
 database; the dashboard shows them in the Reports tab.
+
+
+<img width="1240" height="812" alt="image" src="https://github.com/user-attachments/assets/cad47f81-122f-4aa0-9f4b-e5ef27c0af03" />
+
+
 
 ## Quick start (PAPER)
 
