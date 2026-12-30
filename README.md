@@ -172,3 +172,8 @@ keys and only signs orders locally (it sends none), so run it only if you want t
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+## Donations 
+
+XMR  8BnEHoT9MBgQY6qLFuWDJT5ioyepJEmrpMgXDZBWe1mJ5XfJZsWLAkVgD9LwuvwV9oYZVQpHwzSej39fMAHV1tLWTFMf4Vq
